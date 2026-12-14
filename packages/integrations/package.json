@@ -34,7 +34,7 @@
 		"lint:fix": "biome check --write ."
 	},
 	"dependencies": {
-		"sanitize-html": "^2.17.6",
+		"sanitize-html": "^2.18.1",
 		"turndown": "^7.2.4"
 	},
 	"devDependencies": {

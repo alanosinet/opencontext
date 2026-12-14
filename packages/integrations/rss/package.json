@@ -24,8 +24,8 @@
 	"description": "OpenContext · rss module",
 	"keywords": ["opencontext"],
 	"dependencies": {
-		"fast-xml-parser": "^4.3.4",
-		"zod": "^4.3.6"
+		"fast-xml-parser": "^5.12.1",
+		"zod": "^4.6.6"
 	},
 	"peerDependencies": {
 		"react": ">=18.0.0"
