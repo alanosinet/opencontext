@@ -51,7 +51,7 @@
 		"pdfjs-dist": "^4.9.155",
 		"pg": "^8.13.1",
 		"sqlite-vec": "^0.1.9",
-		"zod": "^4.3.6"
+		"zod": "^4.6.6"
 	},
 	"devDependencies": {
 		"@melandlabs/config": "workspace:*",

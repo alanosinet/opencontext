@@ -24,7 +24,7 @@
 	"description": "OpenContext · insights module",
 	"keywords": ["opencontext"],
 	"dependencies": {
-		"zod": "^4.3.6"
+		"zod": "^4.6.6"
 	},
 	"peerDependencies": {
 		"react": ">=18.0.0"
